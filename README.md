@@ -71,6 +71,6 @@ The suite covers the board end to end (posting, permissions, moderation, search,
 
 1.0.2
 
-## Rights
+## Licence
 
-The source is published for viewing. All rights reserved.
+MIT. See [LICENSE](LICENSE).
